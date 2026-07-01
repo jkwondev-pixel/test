@@ -1,0 +1,157 @@
+/* 기본 초기화 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+  background-color: #161d24;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+
+.hero-section {
+  width: 100%;
+  min-height: 100vh; /* 화면 전체 높이 차지 */
+  
+  /* background-image는 HTML에서 직접 제어하므로 삭제 크기 및 정렬 옵션만 남김 */
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* 상단 헤더 */
+.header {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 로고 스타일 */
+.logo {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+.logo-sub {
+  font-size: 12px;
+  font-weight: 700;
+  color: #ff3b30; /* kt 레드 포인트 컬러 예시 */
+}
+.logo-main {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+/* 내비게이션 링크 */
+.nav {
+  display: flex;
+  gap: 24px;
+}
+.nav-link {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+.nav-link:hover {
+  color: #ffffff;
+}
+
+/* 상단 우측 버튼 */
+.btn-cta {
+  background-color: #e53935; /* 시안의 붉은 버튼 색상 */
+  color: #ffffff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-cta:hover {
+  background-color: #d32f2f;
+}
+
+/* 중앙 본문 콘텐츠 영역 */
+.hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px 100px 20px; /* 아래쪽 여백 확보 */
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* 메인 타이틀 */
+.hero-title {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #ffffff;
+  margin-bottom: 24px;
+  letter-spacing: -1px;
+}
+
+/* 서브 설명 문구 */
+.hero-description {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: rgba(245, 245, 245, 0.9);
+  margin-bottom: 40px;
+}
+
+/* 프로젝트 결과물 보러가기 버튼 */
+.btn-secondary {
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  padding: 12px 32px;
+  border-radius: 24px;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(4px);
+  transition: all 0.2s ease;
+}
+.btn-secondary:hover {
+  background-color: #ffffff;
+  color: #161d24;
+  border-color: #ffffff;
+}
+
+/* 반응형 대응 (화면이 작아질 때 폰트 크기 조절) */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .nav {
+    display: none; /* 모바일에서는 링크 숨김 (필요시 메뉴 버튼으로 대체) */
+  }
+  .hero-title {
+    font-size: 28px;
+  }
+  .hero-description {
+    font-size: 15px;
+  }
+}
